@@ -1,0 +1,58 @@
+/* contact */
+.contact .box-head {
+    text-align: center;
+    padding: 20px;
+}
+.contact .box-head .title{
+    margin-bottom: 40px;
+}
+.contact .box-head .desc{
+    color: gray;
+}
+.contact .inner-info{
+    border-bottom: solid 4px green;
+    border-top: solid 4px green;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+.contact .inner-info .inner-list{
+    padding: 20px;
+}
+.contact .inner-info .inner-list .inner-item{
+    display: flex;
+    margin-bottom: 20px;
+    align-items: center;
+    color: gray;
+}
+.contact .inner-info .inner-list .inner-item .icon {
+    width: 40px;
+    height: 40px;
+    background: rgb(237, 235, 235);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    color: green;
+}
+.contact .inner-info .inner-list .inner-item .content{
+    flex: 1;
+}
+.contact .inner-info .inner-list .inner-item .title{
+    color: black;
+    font-size: 19px;
+    font-weight: 600;
+}
+.contact .inner-info .inner-map{
+    width: 100%;
+    aspect-ratio: 4/3;
+    padding: 20px;
+}
+.contact .inner-wrap .inner-form{
+    border-bottom: solid 4px green;
+    border-top: solid 4px green;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    padding: 20px;
+    height: 100%;
+}
+
+/* end contact */
